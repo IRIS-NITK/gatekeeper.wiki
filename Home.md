@@ -1,5 +1,5 @@
 ## Welcome to the gatekeeper's wiki!
-Wiki contains details of API contracts for the server
+An iptables based port forwarding API server. Wiki contains details of the API contracts.
 
 ### Each request will be authenticated by API server with the auth token passed.
 Example: `curl -X GET http://<Forwardingserver_IP>/connections  -H 'Authorization: Token <token here>'`
